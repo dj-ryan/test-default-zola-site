@@ -1,7 +1,7 @@
 +++
 title = "Desktop Computer"
 date = 2020-01-01
-template = "post.html"
+# template = "post.html"
 draft = false
 
 [extra]

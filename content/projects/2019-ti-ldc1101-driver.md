@@ -1,7 +1,7 @@
 +++
 title = "TI LDC1101 Driver"
 date = 2019-01-01
-template = "post.html"
+# template = "post.html"
 draft = false
 
 [extra]

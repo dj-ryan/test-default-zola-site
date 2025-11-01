@@ -1,7 +1,7 @@
 +++
 title = "DJ's Boombox"
 date = 2018-01-01
-template = "post.html"
+# template = "post.html"
 draft = false
 
 [extra]

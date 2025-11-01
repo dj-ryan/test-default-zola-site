@@ -1,7 +1,7 @@
 +++
 title = "Balboa Bot"
 date = 2022-01-01
-template = "post.html"
+# template = "post.html"
 draft = false
 
 [extra]

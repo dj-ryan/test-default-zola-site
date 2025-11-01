@@ -1,7 +1,7 @@
 +++
 title = "Chess board v1.0"
 date = 2021-01-01
-template = "post.html"
+# template = "post.html"
 draft = false
 
 [extra]
